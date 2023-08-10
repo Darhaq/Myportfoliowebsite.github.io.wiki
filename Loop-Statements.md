@@ -1,6 +1,6 @@
 Welcome to the Myportfoliowebsite.github.io wiki!
 
-## Write a program that accepts an integer n then displays all the numbers from 1 to n on the screen, which are separated by space.
+## 1. Write a program that accepts an integer n then displays all the numbers from 1 to n on the screen, which are separated by space.
 
 For example, if you enter 10 from the keyboard, the program will produce the following result:
 
@@ -113,7 +113,7 @@ namespace Loop {
 }
 ```
 
-## Write a program that accepts two integers a and b from the user and displays all numbers from a to b (including a and b) on the screen.
+## 2. Write a program that accepts two integers a and b from the user and displays all numbers from a to b (including a and b) on the screen.
 
 For example, if a = 5, b = 9, the code will produce the following result:
 
@@ -138,7 +138,7 @@ namespace Loop {
 }
 ```
 
-## Write a program that accepts an integer n from the user then displays all numbers from n to -n in descending order.
+## 3. Write a program that accepts an integer n from the user then displays all numbers from n to -n in descending order.
 
 For example, if n = 5, the code will produce the following result:
 
@@ -162,7 +162,7 @@ namespace Loop {
 }
 ```
 
-## Write a program that accepts two integers a and b from the user and displays the sum of all the numbers from a to b on the screen:
+## 4. Write a program that accepts two integers a and b from the user and displays the sum of all the numbers from a to b on the screen:
 
 For example, if a = 5, b = 9, the program will produce the following result:
 
@@ -192,7 +192,7 @@ namespace Loop {
 }
 ```
 
-## Write a program that accepts an integer n from the user and displays the sum of all odd numbers from 0 to n on the screen.
+## 5. Write a program that accepts an integer n from the user and displays the sum of all odd numbers from 0 to n on the screen.
 
 For example, if n = 7, the program will produce the following result:
 
@@ -223,7 +223,7 @@ namespace Loop {
 }
 ```
 
-## Write a program that accepts two integers a and b from the user and prints all the numbers from a to b, which are divisible by 3:
+## 6. Write a program that accepts two integers a and b from the user and prints all the numbers from a to b, which are divisible by 3:
 
 For example, if a = 1, b = 20, the program will produce the following result:
 
@@ -257,7 +257,7 @@ namespace Loop {
 ```
 
 
-## Write a program that accepts an integer n from the user and displays the result of n! on the screen.
+## 7. Write a program that accepts an integer n from the user and displays the result of n! on the screen.
 
 For example, if n = 5, the program will display on the screen as below:
 
@@ -286,7 +286,7 @@ namespace Loop {
 }
 ```
 
-## Write a program that accepts an integer n from the user and prints the divisors of n where n > 0.
+## 8. Write a program that accepts an integer n from the user and prints the divisors of n where n > 0.
 
 For example, if n = 12, the screen will display as below:
 
