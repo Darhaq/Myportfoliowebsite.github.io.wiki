@@ -1,35 +1,127 @@
-Write a program that accepts an integer n from the user then checks the following conditions:
+## Write a program that accepts an integer n from the user then checks whether n is an even or odd number.
+
+If n is an even number, print the following line:
+
+n is an even number
+
+If n is an odd number, print the following line:
+
+n is an odd number
+
+Theory
+
+In this lesson, we learn how to use conditional statements (if or if-else).
+
+The if Statement:
+
+We use the if statement to specify a block of code to be executed if a condition is true.
+
+For example, to check whether n is divisible by 2 or not, do the following:
+```csharp
+if (n % 2 == 0) {
+    // If n is divisible by 2, print "n is an even number"
+    Console.WriteLine("n is an even number");
+}
+if (n % 2 != 0) {
+    // If n is not divisible by 2, print "n is an odd number"
+    Console.WriteLine("n is an odd number");
+}
+```
+In C#, == operator compares whether the values on both sides of the operator are equal, != operator compares whether values on both sides of the operator are not equal. As the above example, if (n % 2 == 0) is the statement to check whether the n leaves remainder 0 when divided by 2, if (n % 2 != 0) is the statement to check whether the remainder is not equal to 0 when n divided by 2.
+
+Note: The assignment operator (= operator, with one equal sign) is not the same as the equality comparison operator (== operator, with two equal signs); the first one (=) assigns the value on the right-hand to the variable on its left, while the other (==) compares whether the values on both sides of the operator are equal.
+
+The if-else statement:
+
+It's used to execute some statement code block if the expression is evaluated to true, otherwise executes else statement code block.
+```csharp
+if (n % 2 == 0) {
+	// If n is divisible by 2, print "n is an even number"
+	Console.WriteLine("n is an even number");
+} else {
+	// If n is not divisible by 2, print "n is an odd number"
+	Console.WriteLine("n is an odd number");
+}
+```
+Now you can return to the Task and solve it or refer to the instruction below.
+
+Instruction
+
+Code sample using if:
+```csharp
+using System;
+
+namespace Input {
+    class Program {
+        static void Main(string[] args) {
+            int n = int.Parse(Console.ReadLine());
+            if (n % 2 == 0) {
+                Console.WriteLine("n is an even number");
+            }
+            if (n % 2 != 0) {
+                Console.WriteLine("n is an odd number");
+            }
+        }
+    }
+}
+```
+Code sample using if-else:
+```csharp
+using System;
+
+namespace Input {
+    class Program {
+        static void Main(string[] args) {
+            int n = int.Parse(Console.ReadLine());
+            if (n % 2 == 0) {
+                Console.WriteLine("n is an even number");
+            } else {
+                Console.WriteLine("n is an odd number");
+            }
+        }
+    }
+}
+```
+
+## Write a program that accepts an integer n from the user then checks the following conditions:
 
 If n is a positive integer, print the following line on the screen:
 
 n is a positive number
+
 If n is a negative integer, print the following line on the screen:
 
 n is a negative number
+
 If n is equal to 0, print the following line on the screen:
 
 n is equal to 0
-Theory
-To check whether a number is equal to 0 or not, use if statement and == operator. Example:
 
+Theory
+
+To check whether a number is equal to 0 or not, use if statement and == operator. Example:
+```csharp
 if (n == 0) {
     Console.WriteLine("n is equal to 0");
 }
+```
 To check whether a number is positive or negative, use if statement and > operator and < operator. Example:
-
+```csharp
 if (n > 0) {
     Console.WriteLine("n is a positive number");
 }
 if (n < 0) {
     Console.WriteLine("n is a negaive number");
 }
+```
 Now you can return to the Task and solve it or refer to the instruction below.
 
 Instruction
+
 See the 3 code samples below:
 
 Code using if statement:
-
+```csharp
 using System;
 
 namespace Statement {
@@ -48,8 +140,9 @@ namespace Statement {
         }
     }
 }
+```
 Code sample using if-else statement:
-
+```csharp
 using System;
 
 namespace Statement {
@@ -68,8 +161,9 @@ namespace Statement {
 		}
     }
 }
+```
 The above code can be written shorter as below:
-
+```csharp
 using System;
 
 namespace Statement {
