@@ -1,13 +1,203 @@
-Write a program that accepts two integers a and b from the user then checks whether both a and b are not equal to zero or not. 
+Write a program that accepts an integer n from the user then checks the following conditions:
+
+If n is a positive integer, print the following line on the screen:
+
+n is a positive number
+If n is a negative integer, print the following line on the screen:
+
+n is a negative number
+If n is equal to 0, print the following line on the screen:
+
+n is equal to 0
+Theory
+To check whether a number is equal to 0 or not, use if statement and == operator. Example:
+
+if (n == 0) {
+    Console.WriteLine("n is equal to 0");
+}
+To check whether a number is positive or negative, use if statement and > operator and < operator. Example:
+
+if (n > 0) {
+    Console.WriteLine("n is a positive number");
+}
+if (n < 0) {
+    Console.WriteLine("n is a negaive number");
+}
+Now you can return to the Task and solve it or refer to the instruction below.
+
+Instruction
+See the 3 code samples below:
+
+Code using if statement:
+
+using System;
+
+namespace Statement {
+    class Program {
+        static void Main(string[] args) {
+            int n = int.Parse(Console.ReadLine());
+            if (n == 0) {
+                Console.WriteLine("n is equal to 0");
+            }
+            if (n < 0) {
+                Console.WriteLine("n is a negative number");
+            }
+            if (n > 0) {
+                Console.WriteLine("n is a positive number");
+            }
+        }
+    }
+}
+Code sample using if-else statement:
+
+using System;
+
+namespace Statement {
+    class Program {
+        static void Main(string[] args) {
+            int n = int.Parse(Console.ReadLine());
+			if (n == 0) {
+				Console.WriteLine("n is equal to 0");
+			} else {
+				if (n < 0) {
+					Console.WriteLine("n is a negative number");
+				} else {
+					Console.WriteLine("n is a positive number");
+				}
+			}
+		}
+    }
+}
+The above code can be written shorter as below:
+
+using System;
+
+namespace Statement {
+    class Program {
+        static void Main(string[] args) {
+            int n = int.Parse(Console.ReadLine());
+			if (n == 0) {
+				Console.WriteLine("n is equal to 0");
+			} else if (n < 0) {
+				Console.WriteLine("n is a negative number");
+			} else {
+				Console.WriteLine("n is a positive number");
+			}
+		}
+    }
+}
+```
+
+## Write a program that accepts two integers a and b from the user then checks the following conditions:
+
+If a is greater than or equal to b, print the following line on the screen:
+
+a is greater than or equal to b
+otherwise, if a is smaller than b, print the following line on the screen:
+
+a is smaller than b
+
+Theory
+
+To check whether a number is greater than or equal to another number, we use the >= operator. Example:
+```csharp
+if (a >= b) {
+	/* 
+	If a is greater than or equal to b, print "a is greater than or equal to b"
+	on the screen
+	*/
+	Console.WriteLine("a is greater than or equal to b");
+}
+```
+Now you can return to the Task and solve it or refer to the instruction below.
+
+Instruction
+```csharp
+using System;
+
+namespace Statement {
+    class Program {
+        static void Main(string[] args) {
+            int a = int.Parse(Console.ReadLine());
+            int b = int.Parse(Console.ReadLine());
+            if (a >= b)
+            {
+                Console.WriteLine("a is greater than or equal to b");
+            }
+            else if (a < b)
+            {
+                Console.WriteLine("a is smaller than b");
+            }
+	}
+    }
+}
+```
+
+## Write a program that accepts the names of two people from the user then checks whether these two names are the same or not.
+
+If two names are the same, print the following line on the screen:
+
+two people have the same name
+
+If two names are different, print the following line on the screen:
+
+two people don't have the same name
+
+Theory
+
+In C#, we use == operator to compare the two given strings. Example:
+```csharp
+using System;
+
+namespace Statement {
+    class Program {
+        static void Main(string[] args) {
+            string a = "abc";
+            string b = "abc";
+            Console.WriteLine(a == b);            
+        }
+    }
+}
+```
+When the above code is compiled and executed, it produces the following result:
+
+True
+
+Now you can return to the Task and solve it or refer to the instruction below.
+
+Instruction
+
+Code sample:
+```csharp
+using System;
+
+namespace Statement {
+    class Program {
+        static void Main(string[] args) {
+            string name1 = Console.ReadLine();
+            string name2 = Console.ReadLine();
+            if(name1 == name2) {
+                Console.WriteLine("two people have the same name");
+            } else {
+                Console.WriteLine("two people don't have the same name");
+            }
+        }
+    }
+}
+```
+
+## Write a program that accepts two integers a and b from the user then checks whether both a and b are not equal to zero or not. 
 If two values are not equal to 0, print the following line on the screen:
 
 a is not equal to 0 and b is not equal to 0
 If a or b is equal to 0, print the following line on the screen:
 
 a is equal to 0 or b is equal to 0
-Theory
-To check if a number is not equal to 0, you can use the if statement and the not-equal-to operator (!=). For example, to check if variable a is not equal to 0, do the following:
 
+Theory
+
+To check if a number is not equal to 0, you can use the if statement and the not-equal-to operator (!=). For example, to check if variable a is not equal to 0, do the following:
+```csharp
 if (a != 0) {
     // If a is not equal to 0, print "a is not equal to zero"
     System.out.println("a is not equal to 0");
