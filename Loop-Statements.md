@@ -1,5 +1,3 @@
-Welcome to the Myportfoliowebsite.github.io wiki!
-
 ## 1. Write a program that accepts an integer n then displays all the numbers from 1 to n on the screen, which are separated by space.
 
 For example, if you enter 10 from the keyboard, the program will produce the following result:
