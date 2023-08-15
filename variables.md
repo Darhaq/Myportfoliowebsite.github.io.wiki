@@ -25,3 +25,30 @@ double | 8bytes | Stores fractional numbers. Sufficient for storing 15 decimal d
 <!--EndFragment-->
 </body>
 </html>
+
+Column Size in the above table shows the number of bytes that the program needs to store the value of a specific data type. For example, if you want to declare variable a of type int, the program's RAM needs 4 bytes to store it.
+
+The table does not include string because the size of type string depends on its number of characters.
+
+It can be seen that the larger the range of data type, the more memory it needs. Therefore, you need to use data types appropriately. For example, to store the number of students in a class, you should use type short or int instead of using long long.
+
+The unsigned keyword in front of a datatype is a data type specifier, that makes a variable only represent natural numbers (positive numbers and zero). For example, if an int typically holds values from -32768 to 32767, an unsigned int will hold values from 0 to 65535
+
+Note: When using unsigned value types with substractions, remember that this data type can only store positive integers, see the following example:
+```csharp
+#include<iostream>
+
+using namespace std;
+
+int main(){
+    unsigned int a = 5;
+    unsigned int b = 8;
+    cout << a - b;
+    return 0;
+}
+```
+When the above code is compiled and executed, it produces the following result:
+```csharp
+4294967293
+```
+The answer to the question is "short".
