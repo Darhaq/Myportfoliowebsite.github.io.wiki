@@ -1,3 +1,123 @@
+
+
+## Write a program that accepts the values of two integers a and b from the user then displays the results of the following operations:
+```csharp
+a + b = {P1}
+a - b = {P2}
+a * b = {P3}
+a / b = {P4}
+a % b = {P5}
+```
+Where:
+
+{P1} is the sum of a and b.
+
+{P2} is the difference between a and b.
+
+{P3} is the product of a and b.
+
+{P4} is the quotient of a and b.
+
+{P5} is the remainder when we divide a by b.
+
+For example, if you input the following values:
+```csharp
+10 5
+```
+the code will produce the following result:
+```csharp
+a + b = 15
+a - b = 5
+a * b = 50
+a / b = 2
+a % b = 0
+```
+Instruction
+
+Code sample:
+```csharp
+using System;
+
+namespace Input {
+    class Program {
+        static void Main(string[] args) {
+            int a = int.Parse(Console.ReadLine());
+            int b = int.Parse(Console.ReadLine());
+            Console.WriteLine("a + b = " + (a + b));
+            Console.WriteLine("a - b = " + (a - b));
+            Console.WriteLine("a * b = " + (a * b));
+            Console.WriteLine("a / b = " + (a / b));
+            Console.WriteLine("a % b = " + (a % b));
+        }
+    }
+}
+```
+
+## Write a program to read the name and age of a random person then display the following line on the screen:
+```csharp
+In 15 years, age of {P1} will be {P2}
+```
+With {P1} is the name and {P2} is the age of that person in 15 years.
+
+For example, if you enter:
+
+Tuan 23
+
+the screen will display as below:
+```csharp
+In 15 years, age of Tuan will be 38
+```
+Instruction:
+
+Code sample:
+```csharp
+using System;
+
+namespace Input {
+    class Program {
+        static void Main(string[] args) {
+            string name = Console.ReadLine();
+            int age = int.Parse(Console.ReadLine());
+            Console.WriteLine("In 15 years, age of " + name + " will be " + (age + 15));
+        }
+    }
+}
+```
+
+## Given two integer values a and b. Write a program that accepts a and b from the user and swaps the value of a and b then prints the following line on the screen:
+```csharp
+after swapping, a = {P1}, b = {P2}
+```
+where {P1} is the value of a after swapping and {P2} is the value of b after swapping.
+
+For example, if a = 3 and b = 4, we enter the following values:
+```csharp
+3 4
+```
+When the code is compiled and executed, it produces the following result:
+```csharp
+after swapping, a = 4, b = 3
+```
+Instruction
+
+You can swap a and b with a temporary variable c as below:
+```csharp
+int c = a;
+
+a = b;
+
+b = c;
+```
+code sample:
+```csharp
+            int a = int.Parse(Console.ReadLine());
+            int b = int.Parse(Console.ReadLine());
+            int c = a;
+            a = b;
+            b = c;
+            Console.WriteLine("after swapping, a = " + a + ", b = " + b);
+```
+
 ## Write a program that accepts the radius r of a circle from the user then displays the circumference of that circle knowing that π = 3.14:
 
 Circumference = {P}
