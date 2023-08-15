@@ -1,4 +1,4 @@
-## Write a program that accepts an integer n from the user then checks whether n is an even or odd number.
+## 1. Write a program that accepts an integer n from the user then checks whether n is an even or odd number.
 
 If n is an even number, print the following line:
 
@@ -83,7 +83,7 @@ namespace Input {
 }
 ```
 
-## Write a program that accepts an integer n from the user then checks the following conditions:
+## 2. Write a program that accepts an integer n from the user then checks the following conditions:
 
 If n is a positive integer, print the following line on the screen:
 
@@ -182,7 +182,7 @@ namespace Statement {
 }
 ```
 
-## Write a program that accepts two integers a and b from the user then checks the following conditions:
+## 3. Write a program that accepts two integers a and b from the user then checks the following conditions:
 
 If a is greater than or equal to b, print the following line on the screen:
 
@@ -227,7 +227,7 @@ namespace Statement {
 }
 ```
 
-## Write a program that accepts the names of two people from the user then checks whether these two names are the same or not.
+## 4. Write a program that accepts the names of two people from the user then checks whether these two names are the same or not.
 
 If two names are the same, print the following line on the screen:
 
@@ -280,7 +280,7 @@ namespace Statement {
 }
 ```
 
-## Write a program that accepts two integers a and b from the user then checks whether both a and b are not equal to zero or not. 
+## 5. Write a program that accepts two integers a and b from the user then checks whether both a and b are not equal to zero or not. 
 If two values are not equal to 0, print the following line on the screen:
 
 a is not equal to 0 and b is not equal to 0
@@ -341,7 +341,7 @@ namespace Statement {
 }
 ```
 
-## Write a program that accepts three integers from the user and prints the biggest number among them on the screen.
+## 6. Write a program that accepts three integers from the user and prints the biggest number among them on the screen.
 
 For example, if you enter three numbers as below:
 
@@ -423,7 +423,7 @@ namespace Statement {
 }
 ```
 
-## Write a program that accepts an integer a from the user then checks whether a is in the range [10, 100] or not.
+## 7. Write a program that accepts an integer a from the user then checks whether a is in the range [10, 100] or not.
 
 If a is in the range [10, 100], print the following line on the screen:
 
@@ -470,7 +470,7 @@ namespace Statement {
 }
 ```
 
-## Write a program that accepts the test score of a student (knowing that the valid score is greater than or equal to 0 and less than or equal to 10) from the user and checks whether the entered score is valid or not.
+## 8. Write a program that accepts the test score of a student (knowing that the valid score is greater than or equal to 0 and less than or equal to 10) from the user and checks whether the entered score is valid or not.
 
 If the score is valid, print the following line on the screen:
 
@@ -530,7 +530,7 @@ namespace Statement {
 }
 ```
 
-## Write a program that accepts 3 integers a, b, c from the user then checks whether a, b, c (in this order) can make an increasing numeric sequence.
+## 9. Write a program that accepts 3 integers a, b, c from the user then checks whether a, b, c (in this order) can make an increasing numeric sequence.
 
 If a ≤ b and b ≤ c, print the following line:
 
